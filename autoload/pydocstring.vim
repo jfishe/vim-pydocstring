@@ -1,6 +1,6 @@
 " Insert Docstring.
 " Author:      Shinya Ohyanagi <sohyanagi@gmail.com>
-" WebPage:     http://github.com/heavenshell/vim-pydocstriong/
+" WebPage:     https://github.com/heavenshell/vim-pydocstring/
 " Description: Generate Python docstring to your Python script file.
 " License:     BSD, see LICENSE for more details.
 " NOTE:        This module is heavily inspired by php-doc.vim and

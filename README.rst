@@ -11,7 +11,7 @@ vim-pydocstring is a generator for Python docstrings and is capable of automatic
 * inserting one-line docstrings
 * inserting multi-line docstrings
 
-This plugin is heavily inspired by `phpdoc.vim <http://www.vim.org/scripts/script.php?script_id=1355>`_ and `sonictemplate.vim <https://github.com/mattn/sonictemplate-vim>`_.
+This plugin is heavily inspired by `phpdoc.vim <https://www.vim.org/scripts/script.php?script_id=1355>`_ and `sonictemplate.vim <https://github.com/mattn/vim-sonictemplate>`_.
 
 Install
 -------
